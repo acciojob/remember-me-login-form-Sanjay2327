@@ -15,7 +15,6 @@ document.getElementById("submit").addEventListener("click", (e) => {
         localStorage.removeItem("password");
     }
 });
-existing.hidden = true;
 
 window.addEventListener("load", () => {
     if (localStorage.getItem("username") !== null) {
