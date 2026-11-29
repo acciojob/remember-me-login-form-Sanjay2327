@@ -2,13 +2,13 @@ const username = document.getElementById("username");
 const password = document.getElementById("password");
 const checkbox = document.getElementById("checkbox");
 const existing = document.getElementById("existing");
-
+function checkExisting() {
   if (localStorage.getItem("username") !== null) {
         existing.hidden = false;
     } else {
         existing.hidden = true;
     }
-
+}
 
 document.getElementById("submit").addEventListener("click", (e) => {
     e.preventDefault()
@@ -20,6 +20,7 @@ document.getElementById("submit").addEventListener("click", (e) => {
         localStorage.removeItem("username");
         localStorage.removeItem("password");
     }
+    checkExisting()
 });
 
   
