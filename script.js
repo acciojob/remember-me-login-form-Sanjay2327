@@ -3,6 +3,12 @@ const password = document.getElementById("password");
 const checkbox = document.getElementById("checkbox");
 const existing = document.getElementById("existing");
 
+  if (localStorage.getItem("username") !== null) {
+        existing.hidden = false;
+    } else {
+        existing.hidden = true;
+    }
+
 
 document.getElementById("submit").addEventListener("click", (e) => {
     e.preventDefault()
@@ -16,14 +22,7 @@ document.getElementById("submit").addEventListener("click", (e) => {
     }
 });
 
-window.addEventListener("load", () => {
-    if (localStorage.getItem("username") !== null) {
-        existing.hidden = false;
-    } else {
-        existing.hidden = true;
-    }
-})
-
+  
 existing.addEventListener("click", () => {
     alert("Logged in as " + localStorage.getItem("username"))
 })
