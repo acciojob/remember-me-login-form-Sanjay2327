@@ -1,4 +1,3 @@
-//your JS code here. If required.
 const username = document.getElementById("username");
 const password = document.getElementById("password");
 const checkbox = document.getElementById("checkbox");
@@ -19,10 +18,13 @@ document.getElementById("submit").addEventListener("click", (e) => {
 });
 
 window.addEventListener("load", () => {
-    alert("Logged in as " + username.value);
     if (localStorage.getItem("username") !== null) {
         existing.hidden = false;
     } else {
         existing.hidden = true;
     }
 })
+
+existing.addEventListener("click" , () => {
+      alert("Logged in as " + localStorage.getItem("username" )) 
+} )
