@@ -3,7 +3,6 @@ const password = document.getElementById("password");
 const checkbox = document.getElementById("checkbox");
 const existing = document.getElementById("existing");
 
-document.addEventListener("DOMContentLoaded" , checkExisting );
 
 function checkExisting() {
   if (localStorage.getItem("username") !== null) {
@@ -12,9 +11,9 @@ function checkExisting() {
         existing.hidden = true;
     }
 }
+checkExisting() ;
 
-
-document.getElementById("submit").addEventListener("click", (e) => {
+document.querySelector("form").addEventListener("submit", (e) => {
     e.preventDefault()
     alert("Logged in as " + username.value);
     if (checkbox.checked) {
