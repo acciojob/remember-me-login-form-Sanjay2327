@@ -12,6 +12,7 @@ function checkExisting() {
     }
 }
 checkExisting() ;
+document.addEventListener("DOMContentLoaded", checkExisting);
 
 document.querySelector("form").addEventListener("submit", (e) => {
     e.preventDefault()
